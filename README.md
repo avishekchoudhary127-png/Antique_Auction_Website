@@ -42,7 +42,7 @@ The project includes multiple web pages with consistent styling, simple navigati
 # Technologies Used
 
 *HTML: Used to create the structure and content of web pages.
-*CSS3: Used for styling, layouts, colours, typography, and responsive design.
+*CSS : Used for styling, layouts, colours, typography, and responsive design.
 
 # Design Highlights
 
@@ -74,12 +74,6 @@ The main objective of this project is to develop an attractive and user-friendly
 
 # Author
 
-Developed as a front-end web development project using HTML5 and CSS3.
+Developed as a front-end web development project using HTML and CSS.
 
-# Future Enhancements
 
-- Implement JavaScript-based form validation.
-- Add backend integration for user registration and login.
-- Implement database connectivity.
-- Add auction bidding functionality.
-- Add user profiles and auction management features.
